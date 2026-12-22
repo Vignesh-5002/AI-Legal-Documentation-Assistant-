@@ -1,0 +1,167 @@
+[
+  {
+    "id": "ICA-SEC10",
+    "act": "The Indian Contract Act, 1872",
+    "section": "Section 10",
+    "title": "What agreements are contracts",
+    "document_type": "All",
+    "clause_category": "Capacity & Enforceability",
+    "text": "All agreements are contracts if they are made by the free consent of parties competent to contract, for a lawful consideration and with a lawful object, and are not hereby expressly declared to be void. Parties must attain majority, be of sound mind, and not disqualified by any law.",
+    "mandatory_elements": ["Mutual free consent", "Competent legal parties", "Lawful consideration", "Lawful object"],
+    "practical_application": "Every agreement must identify the parties by full legal name, age/capacity, and address, with clear reciprocal consideration."
+  },
+  {
+    "id": "ICA-SEC27",
+    "act": "The Indian Contract Act, 1872",
+    "section": "Section 27",
+    "title": "Agreement in restraint of trade void",
+    "document_type": "Employment Contract, NDA, Partnership Agreement",
+    "clause_category": "Non-Compete & Restrictive Covenants",
+    "text": "Every agreement by which any one is restrained from exercising a lawful profession, trade or business of any kind, is to that extent void. Exception allows restriction on sale of goodwill within specified local limits. Post-employment non-compete clauses are unenforceable under Indian law, whereas non-solicitation and confidentiality obligations during and after term remain fully enforceable.",
+    "mandatory_elements": ["Reasonable scope", "Confidentiality protection without blanket trade prohibition", "Non-solicitation carveout"],
+    "practical_application": "Restrictive covenants must be framed as protection of proprietary intellectual property and client confidentiality rather than general prohibition of livelihood."
+  },
+  {
+    "id": "ICA-SEC73-74",
+    "act": "The Indian Contract Act, 1872",
+    "section": "Sections 73 & 74",
+    "title": "Compensation for loss or breach of contract and liquidated damages",
+    "document_type": "All",
+    "clause_category": "Breach & Liquidated Damages",
+    "text": "When a contract has been broken, the party who suffers by such breach is entitled to receive compensation for any loss or damage naturally arising in the usual course of things. If a sum is named in the contract as liquidated damages or penalty, the aggrieved party is entitled to receive reasonable compensation not exceeding the amount so named.",
+    "mandatory_elements": ["Notice of breach", "Cure period (typically 15-30 days)", "Limitation of liability or pre-estimated genuine damages"],
+    "practical_application": "Specify written cure notice period and stipulate that compensation is a genuine pre-estimate of direct damages rather than an arbitrary penalty."
+  },
+  {
+    "id": "TPA-SEC105",
+    "act": "The Transfer of Property Act, 1882",
+    "section": "Section 105",
+    "title": "Lease defined",
+    "document_type": "Rental Agreement",
+    "clause_category": "Demise of Premises & Rent",
+    "text": "A lease of immovable property is a transfer of a right to enjoy such property, made for a certain time, express or implied, or in perpetuity, in consideration of a price paid or promised, or of money, a share of crops, service or any other thing of value, to be rendered periodically or on specified occasions to the transferor by the transferee, who accepts the transfer on such terms.",
+    "mandatory_elements": ["Precise description of demised premises", "Specified lease duration/term", "Agreed monthly rent amount", "Due date and payment mode"],
+    "practical_application": "Explicitly identify schedule of property (address, carpet area, fixtures) and fixed monthly rent schedule."
+  },
+  {
+    "id": "TPA-SEC106",
+    "act": "The Transfer of Property Act, 1882",
+    "section": "Section 106",
+    "title": "Duration of certain leases and termination notice",
+    "document_type": "Rental Agreement",
+    "clause_category": "Notice & Term",
+    "text": "In the absence of a contract or local law to the contrary, a lease of immovable property for agricultural or manufacturing purposes is terminable by six months' notice, and a lease for any other purpose is terminable by fifteen days' notice. Under contractual tenancy, parties customarily stipulate a mutual 30-day or 60-day written notice period.",
+    "mandatory_elements": ["Written notice requirement", "Minimum notice duration (typically 30 days)", "Conditions for immediate termination upon default"],
+    "practical_application": "A standard rental agreement must feature a distinct Termination & Notice clause stipulating written notice period."
+  },
+  {
+    "id": "TPA-SEC108",
+    "act": "The Transfer of Property Act, 1882",
+    "section": "Section 108",
+    "title": "Rights and liabilities of Lessor and Lessee",
+    "document_type": "Rental Agreement",
+    "clause_category": "Maintenance, Alterations & Quiet Enjoyment",
+    "text": "Lessor is bound to disclose material defects in property and guarantee quiet possession. Lessee is bound to pay rent at proper times, maintain the property in good condition reasonable wear and tear excepted, not commit waste, permit landlord inspection upon reasonable notice, and not erect permanent structures without consent.",
+    "mandatory_elements": ["Security deposit terms & refund timeline", "Utility bill payment responsibility", "Inspection rights upon prior notice", "Prohibition of unauthorized subletting"],
+    "practical_application": "Define tenant obligations for day-to-day minor maintenance and landlord responsibility for major structural repairs."
+  },
+  {
+    "id": "REG-ACT-SEC17",
+    "act": "The Registration Act, 1908",
+    "section": "Section 17(1)(d)",
+    "title": "Documents of which registration is compulsory",
+    "document_type": "Rental Agreement, Partnership Agreement",
+    "clause_category": "Statutory Registration & Tenancy Term",
+    "text": "Leases of immovable property from year to year, or for any term exceeding one year, or reserving a yearly rent, are compulsorily registrable. Residential agreements framed for a period of up to eleven (11) months do not require mandatory registration under this section, though execution on proper state stamp paper remains mandatory under state stamp law.",
+    "mandatory_elements": ["Term specification (11 months exemption)", "Sub-registrar jurisdiction", "Stamp duty payment verification"],
+    "practical_application": "Standard residential leases adopt an 11-month term to comply with Section 17 without incurring compulsory sub-registrar registration formalities."
+  },
+  {
+    "id": "STAMP-ACT-SEC3",
+    "act": "The Indian Stamp Act, 1899 (and State Stamp Schedules)",
+    "section": "Section 3 & Schedule I",
+    "title": "Instruments chargeable with stamp duty",
+    "document_type": "All",
+    "clause_category": "Execution & Stamp Duty Enforceability",
+    "text": "Every instrument described in Schedule I shall be chargeable with duty of the amount indicated. Unstamped or insufficiently stamped instruments are inadmissible in evidence under Section 35 of the Indian Stamp Act until validated by payment of penalty and impounding.",
+    "mandatory_elements": ["Execution on non-judicial e-stamp paper", "Franking or government stamp duty clearance", "Witness signatures with date"],
+    "practical_application": "All generated agreements must feature execution clauses affirming that the instrument is executed on non-judicial stamp paper of appropriate denomination."
+  },
+  {
+    "id": "ITA-SEC43A-72A",
+    "act": "The Information Technology Act, 2000 (and SPDI Rules)",
+    "section": "Sections 43A & 72A",
+    "title": "Protection of sensitive data and penalty for unauthorized disclosure",
+    "document_type": "NDA, Service Agreement, Employment Contract",
+    "clause_category": "Data Confidentiality & Trade Secrets",
+    "text": "Any person who has secured access to any electronic material or record pursuant to a contract and discloses such information without the consent of the person concerned or in breach of a lawful contract with intent to cause wrongful loss or gain is liable to penalty and damages. Parties handling sensitive data must maintain reasonable security practices.",
+    "mandatory_elements": ["Precise definition of Confidential Information", "Standard of care (Reasonable security practices)", "Exclusions (Public domain, prior knowledge, compelled court disclosure)", "Remedy of injunction"],
+    "practical_application": "In NDAs and Service Contracts, stipulate that unauthorized disclosure causes irreparable harm entitling injunctive relief."
+  },
+  {
+    "id": "IPA-SEC4-11",
+    "act": "The Indian Partnership Act, 1932",
+    "section": "Sections 4 & 11",
+    "title": "Partnership relation and contractual rights/duties",
+    "document_type": "Partnership Agreement",
+    "clause_category": "Partnership Constitution & Governance",
+    "text": "Partnership is the relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all. The mutual rights and duties of the partners of a firm may be determined by contract between the partners, and such contract may be express or may be implied by a course of dealing.",
+    "mandatory_elements": ["Firm name and principal place of business", "Capital contribution of each partner", "Profit and loss sharing ratio", "Banking and signing authority"],
+    "practical_application": "Specify exact capital contribution percentages and corresponding profit/loss sharing proportions."
+  },
+  {
+    "id": "IPA-SEC13-39",
+    "act": "The Indian Partnership Act, 1932",
+    "section": "Sections 13 & 39",
+    "title": "Mutual rights, liabilities, and dissolution of partnership",
+    "document_type": "Partnership Agreement",
+    "clause_category": "Capital, Duties & Dissolution",
+    "text": "Subject to contract, a partner is not entitled to receive remuneration for taking part in business; partners are entitled to share equally in profits and must contribute equally to losses; partner indemnifies firm for willful neglect. Dissolution of the firm occurs upon mutual agreement, retirement, expulsion, or notice in partnership at will.",
+    "mandatory_elements": ["Remuneration/Salary to working partners", "Procedure for partner admission/retirement", "Dissolution protocol and valuation of assets", "Arbitration clause for intra-partner disputes"],
+    "practical_application": "Must outline clear guidelines for retirement, valuation of deceased partner's share, and dispute resolution."
+  },
+  {
+    "id": "ACA-SEC7",
+    "act": "The Arbitration and Conciliation Act, 1996",
+    "section": "Section 7",
+    "title": "Arbitration Agreement",
+    "document_type": "All",
+    "clause_category": "Dispute Resolution & Jurisdiction",
+    "text": "An arbitration agreement means an agreement by the parties to submit to arbitration all or certain disputes which have arisen or which may arise between them in respect of a defined legal relationship, whether contractual or not. An arbitration agreement must be in writing. The seat and venue of arbitration and sole arbitrator appointment mechanism should be agreed.",
+    "mandatory_elements": ["Mandatory conciliation/negotiation window", "Reference to sole arbitrator", "Seat and venue of arbitration", "Exclusive courts jurisdiction"],
+    "practical_application": "Include standard multi-tier dispute resolution clause: amicable consultation, followed by arbitration, subject to local court jurisdiction."
+  },
+  {
+    "id": "SRA-SEC14",
+    "act": "The Specific Relief Act, 1963",
+    "section": "Section 14 & 41",
+    "title": "Specific performance and injunctive relief in commercial covenants",
+    "document_type": "Employment Contract, Service Agreement, NDA",
+    "clause_category": "Equitable Remedies & Injunction",
+    "text": "Monetary damages may be inadequate for breach of confidentiality, non-solicitation, and intellectual property covenants. An aggrieved party is entitled to seek urgent temporary or permanent injunction from a court of competent jurisdiction to restrain ongoing or threatened breach.",
+    "mandatory_elements": ["Acknowledgement of irreparable harm", "Right to seek injunction without proving monetary loss"],
+    "practical_application": "In NDAs and Service Agreements, include explicit covenant that damages alone are inadequate and injunction is permissible."
+  },
+  {
+    "id": "EMP-IP-ASSIGN",
+    "act": "Indian Copyright Act, 1957 (Sec 17) & Patents Act, 1970",
+    "section": "Section 17(c)",
+    "title": "Work made for hire and employer ownership of inventions/works",
+    "document_type": "Employment Contract, Service Agreement",
+    "clause_category": "Intellectual Property Assignment",
+    "text": "In the case of a work made in the course of the author's employment under a contract of service or apprenticeship, the employer shall, in the absence of any agreement to the contrary, be the first owner of the copyright therein. For contractors (contract for service), explicit written assignment is mandatory to vest ownership in the client.",
+    "mandatory_elements": ["Work-made-for-hire acknowledgement", "Worldwide irrevocable assignment of IP", "Waiver of moral rights to the fullest extent", "Obligation to execute further confirmatory assignment deeds"],
+    "practical_application": "Include an airtight IP assignment clause distinguishing employment vs independent consultancy."
+  },
+  {
+    "id": "SRV-SLA-INDEMNITY",
+    "act": "General Principles of Indian Commercial Law & Contract Act",
+    "section": "Section 124 & 125",
+    "title": "Contract of indemnity and service warranties",
+    "document_type": "Service Agreement",
+    "clause_category": "Indemnification, SLA & Limitation of Liability",
+    "text": "A contract of indemnity promises to save the other from loss caused by the conduct of the promisor or any other person. Service provider warrants professional standards, timely delivery, and indemnifies client against third-party IP infringement and statutory non-compliance.",
+    "mandatory_elements": ["Deliverables and milestone schedule", "Mutual indemnity for third-party claims", "Limitation of aggregate liability cap (e.g., fees paid in 12 months)"],
+    "practical_application": "Service contracts must clearly delineate deliverable scope, payment milestones, SLA benchmarks, and indemnity limitations."
+  }
+]

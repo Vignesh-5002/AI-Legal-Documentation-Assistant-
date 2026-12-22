@@ -1,0 +1,77 @@
+{
+  "Rental Agreement": {
+    "title": "Standard Indian Registered Residential Lease Agreement (Sub-Registrar Model)",
+    "statutory_basis": "Transfer of Property Act 1882 (Sec 105, 106, 108), Registration Act 1908 (Sec 17), Indian Stamp Act 1899",
+    "standard_clauses": [
+      "Demise of Premises & Tenancy Term",
+      "Rent Payment Schedule & Due Date",
+      "Security Deposit & Deductions/Refund Protocol",
+      "Maintenance, Utilities & Municipal Charges",
+      "Landlord Right of Inspection & Quiet Enjoyment",
+      "Prohibition of Subletting & Commercial Use",
+      "Termination, Notice Period & Handover of Vacant Possession",
+      "Dispute Resolution & Jurisdiction"
+    ],
+    "benchmark_text": "THIS RESIDENTIAL LEASE DEED is made and executed on this 21st day of September, 2026 at Bengaluru, Karnataka, by and between the LESSOR (Landlord) and the LESSEE (Tenant). WHEREAS the Lessor is the absolute owner of the Schedule Property and has agreed to grant lease of the premises for a fixed term of 11 months under Section 105 of the Transfer of Property Act, 1882. The Lessee covenants to pay a monthly rent of Rs. 38,000 in advance on or before the 5th day of every calendar month. The Lessee has paid an interest-free refundable security deposit of Rs. 1,50,000, which shall be refunded simultaneously upon handover of vacant physical possession, subject only to deductions for unpaid rent or documented physical damages beyond reasonable wear and tear. The premises shall be used exclusively for private dwelling and no subletting, assignment, or commercial trade shall be permitted. Either party may determine and terminate this tenancy by serving 30 days prior written notice. Major structural repairs remain the responsibility of the Lessor, while day-to-day minor maintenance and utility electricity/water consumption shall be borne by the Lessee. In witness whereof the parties have signed on non-judicial stamp paper in the presence of two witnesses."
+  },
+  "Non-Disclosure Agreement (NDA)": {
+    "title": "Bilateral Non-Disclosure and Proprietary Information Agreement (NASSCOM / Indian IT Model)",
+    "statutory_basis": "Information Technology Act 2000 (Sec 43A, 72A), Indian Contract Act 1872 (Sec 27), Specific Relief Act 1963",
+    "standard_clauses": [
+      "Definition of Confidential Information",
+      "Standard of Care and Non-Disclosure Obligations",
+      "Statutory Exclusions from Confidentiality",
+      "Permitted Disclosures & Need-to-Know Standard",
+      "Return or Destruction of Confidential Materials",
+      "Term of Confidentiality & Survival",
+      "Right to Injunction and Equitable Relief",
+      "Governing Law & Dispute Resolution"
+    ],
+    "benchmark_text": "THIS BILATERAL NON-DISCLOSURE AGREEMENT is entered into between the Disclosing Party and the Receiving Party for evaluating a strategic business collaboration and technology integration. Confidential Information includes all non-public technical data, source code, algorithms, business plans, and customer records. The Receiving Party covenants to protect Confidential Information using at least reasonable care under Section 43A of the Information Technology Act, 2000 and shall not disclose it to third parties without prior written consent. Exclusions apply to information in public domain or independently developed. Non-disclosure obligations survive for 3 years, with trade secrets protected indefinitely. Monetary damages under Section 73 of the Contract Act being inadequate, the parties agree that injunctive relief under the Specific Relief Act, 1963 is available upon breach. Governed by the laws of India subject to exclusive jurisdiction of competent courts."
+  },
+  "Employment Contract": {
+    "title": "Standard Indian Employment and Proprietary Rights Agreement",
+    "statutory_basis": "Indian Contract Act 1872 (Sec 27), Copyright Act 1957 (Sec 17c), Specific Relief Act 1963",
+    "standard_clauses": [
+      "Appointment, Role & Duties",
+      "Probation, Performance Review & Confirmation",
+      "Compensation, Deductions & Statutory Benefits",
+      "Intellectual Property Assignment (Work-Made-For-Hire)",
+      "Confidentiality & Non-Disclosure of Proprietary Code",
+      "Non-Solicitation & Restrictive Covenants (Section 27 Compliant)",
+      "Termination Protocol (With & Without Cause)",
+      "Dispute Resolution & Governing Law"
+    ],
+    "benchmark_text": "THIS EMPLOYMENT AGREEMENT defines the terms of engagement between the Employer Company and the Employee. Employee is appointed to the designated post with an initial probation of 6 months. Compensation includes monthly CTC subject to statutory TDS and PF deductions. Pursuant to Section 17 of the Copyright Act 1957, all inventions, software programs, and designs developed during employment constitute works made for hire and are assigned exclusively to the Employer. Employee agrees to maintain confidentiality of proprietary trade secrets. In accordance with Section 27 of the Indian Contract Act, post-employment restrictive covenants are limited to non-solicitation of clients and staff for 12 months. Employment is terminable with 60 days written notice or immediate termination for gross misconduct. Governed by the laws of India."
+  },
+  "Service Agreement": {
+    "title": "Standard Commercial Master Services Agreement (MSA)",
+    "statutory_basis": "Indian Contract Act 1872 (Sec 124, 125), Arbitration and Conciliation Act 1996 (Sec 7)",
+    "standard_clauses": [
+      "Scope of Services & Deliverables",
+      "Payment Milestones, Invoicing & Tax (GST)",
+      "Independent Contractor Status",
+      "Intellectual Property Rights & Deliverables Assignment",
+      "Warranties, Service Standards & SLAs",
+      "Indemnification & Limitation of Liability",
+      "Term, Suspension & Termination for Cause",
+      "Arbitration & Governing Law"
+    ],
+    "benchmark_text": "THIS MASTER SERVICES AGREEMENT is executed between Client and Service Provider for professional IT and engineering deliverables. Service Provider acts as an independent contractor. Client shall disburse agreed fees upon milestone deliverables and invoices with applicable GST. Provider warrants non-infringement of third-party IP and provides mutual indemnity for gross negligence. Aggregate liability is capped at total fees paid in preceding 12 months. Either party may terminate with 30 days notice or 15 days cure period for breach. Disputes shall be resolved through binding arbitration under the Arbitration and Conciliation Act, 1996 by a sole arbitrator."
+  },
+  "Partnership Agreement": {
+    "title": "Standard Deed of Partnership under Indian Partnership Act",
+    "statutory_basis": "Indian Partnership Act 1932 (Sec 4, 11, 13, 39, 48), Income Tax Act 1961 (Sec 40b)",
+    "standard_clauses": [
+      "Name of Firm & Principal Business Office",
+      "Capital Contributions & Interest on Capital",
+      "Profit and Loss Sharing Distribution",
+      "Management Duties & Working Partner Remuneration",
+      "Bank Account Operation & Signing Powers",
+      "Admission of New Partners & Retirement Protocols",
+      "Dissolution of Partnership & Valuation of Goodwill",
+      "Arbitration & Dispute Resolution"
+    ],
+    "benchmark_text": "THIS DEED OF PARTNERSHIP is executed under the Indian Partnership Act, 1932 between the Partners to carry on commercial business. The firm name and principal office are formally registered. Initial capital contributions are stipulated with interest payable up to limits permissible under Section 40(b) of the Income Tax Act. Net profits and losses are shared in agreed ratios. Both partners actively participate in management and operate bank accounts jointly. Partner retirement requires 60 days notice and new partners require unanimous consent. Upon dissolution, accounts and goodwill shall be settled in accordance with Section 48 of the Partnership Act. All intra-firm disputes are referred to arbitration."
+  }
+}
